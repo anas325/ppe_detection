@@ -1,0 +1,7 @@
+ultralytics>=8.3
+gradio>=4.44
+opencv-python>=4.9
+numpy
+pyyaml
+huggingface_hub
+pytest

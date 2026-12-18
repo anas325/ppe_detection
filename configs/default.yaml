@@ -1,0 +1,21 @@
+# Model ------------------------------------------------------------------
+model:
+  # Community YOLOv8s PPE model (Apache-2.0), downloaded on first run.
+  hf_repo: killuminati1/construction-ppe-yolov8
+  hf_filename: best.pt
+  path: models/ppe_yolov8s.pt
+  device: cpu
+  imgsz: 416          # inputs are resized to imgsz x imgsz (spec: 416)
+  conf: 0.35
+  iou: 0.5
+
+# Class-name roles. Names must match the model's class names exactly. ----
+classes:
+  person: [Worker]
+  helmet_ok: [Hard_hat]
+  helmet_missing: [No-Helmet]
+  vest_ok: [Vest]
+  vest_missing: [No-Vest]
+
+# Which items a person must wear to be compliant.
+required: [helmet, vest]
